@@ -2,10 +2,10 @@
 title: Terms of Use
 ---
 
-# Terms of Use — BitArcade: GBA Emulator
+# Terms of Use — BitArcade: GBA & SNES Emulator
 
-**Effective date:** 10 November 2026
-**App:** BitArcade: GBA Emulator (Android, package `com.txclabs.gba`)
+**Effective date:** 22 December 2026
+**App:** BitArcade: GBA & SNES Emulator (Android, package `com.txclabs.gba`)
 **Developer:** TXC Labs ("we", "us")
 
 By installing or using BitArcade ("the app") you agree to these terms. If you do not agree, please do
@@ -14,16 +14,18 @@ not use the app.
 ## 1. What the app is
 
 BitArcade is an emulator: it lets your phone run game software made for Game Boy Advance, Game Boy,
-Game Boy Color and NES systems. Apart from a few free sample games (section 3), **the app does not
-include any games.** You add games yourself.
+Game Boy Color, NES, Super Nintendo (SNES), Sega Genesis / Mega Drive and the other consoles shown in the app.
+Apart from a few free sample games (section 3), **the app does not include any games.** You add games yourself.
 
-## 2. Your games (ROMs)
+## 2. Your games (ROMs) and BIOS files
 
-- Only use game files you have the legal right to use, for example backups of cartridges you own,
-  homebrew games, or games whose authors allow you to use them.
+- Only use game files and BIOS files you have the legal right to use, for example backups of cartridges you
+  own, homebrew games, or games whose authors allow you to use them.
 - Do not use the app to copy, download or share games you do not have the right to use. You are
   responsible for the files you add.
-- We do not provide, sell or link to commercial game files.
+- Some consoles need a BIOS file, which the app does not include. Import only a BIOS you have the right to use.
+- We do not host, provide or sell game files. The Explore tab shows a list of games with links to third-party
+  websites; see section 4.
 
 ## 3. Sample games
 
@@ -45,22 +47,29 @@ each game's source code.
 The in-app download list shows free and homebrew games made by other people. Each game belongs to its
 author and is offered under the license shown in the app. We do not create, own or check every game in
 the list, and we may add or remove entries at any time. Downloads come from third-party hosts (such as
-GitHub), whose terms also apply. The download screen also links to third-party homebrew websites. We do
-not run those sites, their own terms apply, and you are responsible for checking that you have the right to
-use any file you get there.
+GitHub), whose terms also apply.
+
+The Explore tab shows a list of games with cover pictures and, when you tap a game, opens a page about it on a
+third-party website. The cover pictures belong to their owners and are loaded from a third-party host. We do not
+run those websites or that host, their own terms apply, and you are responsible for checking that you have the
+right to use any file you get there. The download screen also links to third-party homebrew websites, with the
+same conditions.
 
 ## 5. BitArcade Premium
 
-BitArcade Premium is an optional subscription bought through Google Play. It currently gives unlimited save-state
-slots per game (without Premium you get 3, plus up to 2 more you can unlock by watching rewarded ads).
-Premium also removes all ads. Everything else in the app stays free.
+BitArcade Premium is an optional purchase made through Google Play. It currently unlocks the consoles marked
+Premium in the app (such as SNES and Genesis / Mega Drive), all console themes and unlimited save-state slots per
+game (without Premium you get 3, plus extra slots you can unlock by watching rewarded ads). Premium also removes
+all ads. Game Boy Advance, Game Boy Color, Game Boy and NES stay free.
 
-- **Plans and price.** Weekly and yearly plans are offered. The price, billing period and any free
-  trial are shown in the app and in Google Play before you confirm.
-- **Renewal.** Payment is charged to your Google Play account. The subscription renews automatically at the
-  end of each period unless you cancel it at least 24 hours before the period ends.
-- **Cancelling.** You can cancel any time in Google Play (Payments & subscriptions, or Manage subscription in
-  the app). You keep Premium until the end of the period you paid for.
+- **Plans and price.** Weekly and monthly subscriptions and a one-time lifetime purchase are offered. A yearly
+  subscription is no longer sold, but existing yearly subscribers keep Premium. The price, billing period and any
+  free trial are shown in the app and in Google Play before you confirm.
+- **Renewal.** For subscriptions, payment is charged to your Google Play account and the subscription renews
+  automatically at the end of each period unless you cancel it at least 24 hours before the period ends.
+- **Lifetime purchase.** The lifetime purchase is paid once and does not renew.
+- **Cancelling.** You can cancel a subscription any time in Google Play (Payments & subscriptions, or Manage
+  subscription in the app). You keep Premium until the end of the period you paid for.
 - **Free trial.** If a plan has a free trial and you do not cancel before it ends, the paid subscription starts
   automatically.
 - **Refunds.** Refunds follow Google Play's refund policy.
@@ -71,17 +80,19 @@ Premium also removes all ads. Everything else in the app stays free.
 
 The free version of the app shows ads from Google AdMob. BitArcade Premium turns ads off.
 
-- Rewarded ads are optional. If you watch one, the reward (up to 2 extra save slots) is kept on your device and
-  may be lost if you clear the app's data.
+- Rewarded ads are optional. If you watch one, the reward (extra save slots or a speed option) is kept on your
+  device and may be lost if you clear the app's data.
 - Ads come from third parties. We are not responsible for the content of ads or for the products and
   services they promote.
-- How ads use your information is described in the [Privacy Policy](privacy-policy.html).
+- How ads and usage statistics use your information is described in the [Privacy Policy](privacy-policy.html).
 
 ## 7. Trademarks
 
-Game Boy, Game Boy Color, Game Boy Advance and NES are trademarks of Nintendo. Other names may be
-trademarks of their owners. BitArcade is an independent app and is **not affiliated with, endorsed by or
-sponsored by Nintendo** or any other console maker. The console designs in the app are original artwork.
+Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and SNES are trademarks of Nintendo. Sega,
+Genesis and Mega Drive are trademarks of Sega. Other names may be trademarks of their owners. BitArcade is an
+independent app and is **not affiliated with, endorsed by or sponsored by Nintendo, Sega** or any other console
+maker. The console designs in the app are original artwork or are credited to their authors on the Open source
+licenses page.
 
 ## 8. Open-source software
 
@@ -90,9 +101,9 @@ sponsored by Nintendo** or any other console maker. The console designs in the a
 - NES games run on QuickNES by Shay Green, used under the GNU Lesser General Public License 2.1 or later.
   It is included as a separate library that can be replaced. Source:
   [github.com/libretro/QuickNES_Core](https://github.com/libretro/QuickNES_Core).
-- The Pixelify Sans font is used under the SIL Open Font License 1.1.
-
-Their licenses and source links are listed on the Open source licenses page in Settings.
+- Other consoles run on libretro emulator cores. Each core is used under its own license, and the Open source
+  licenses page in Settings lists every core with its author, license and source link.
+- The Pixelify Sans and Oxanium fonts are used under the SIL Open Font License 1.1.
 
 ## 9. Acceptable use
 
