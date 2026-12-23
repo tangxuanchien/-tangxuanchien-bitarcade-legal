@@ -4,7 +4,7 @@ title: Terms of Use
 
 # Terms of Use — BitArcade: GBA & SNES Emulator
 
-**Effective date:** 22 December 2026
+**Effective date:** 23 December 2026
 **App:** BitArcade: GBA & SNES Emulator (Android, package `com.txclabs.gba`)
 **Developer:** TXC Labs ("we", "us")
 
@@ -14,7 +14,9 @@ not use the app.
 ## 1. What the app is
 
 BitArcade is an emulator: it lets your phone run game software made for Game Boy Advance, Game Boy,
-Game Boy Color, NES, Super Nintendo (SNES), Sega Genesis / Mega Drive and the other consoles shown in the app.
+Game Boy Color, NES, Super Nintendo (SNES), Nintendo DS, Sega Genesis / Mega Drive, Master System, Game Gear,
+SG-1000, PlayStation, Atari 2600, Atari 7800, Neo Geo Pocket and any other console shown in the app. PlayStation
+needs a 64-bit phone.
 Apart from a few free sample games (section 3), **the app does not include any games.** You add games yourself.
 
 ## 2. Your games (ROMs) and BIOS files
@@ -24,6 +26,8 @@ Apart from a few free sample games (section 3), **the app does not include any g
 - Do not use the app to copy, download or share games you do not have the right to use. You are
   responsible for the files you add.
 - Some consoles need a BIOS file, which the app does not include. Import only a BIOS you have the right to use.
+- You can use your own pictures as theme backgrounds and stickers. Only use pictures you have the right to use.
+  They stay on your device.
 - We do not host, provide or sell game files. The Explore tab shows a list of games with links to third-party
   websites; see section 4.
 
@@ -55,12 +59,18 @@ run those websites or that host, their own terms apply, and you are responsible 
 right to use any file you get there. The download screen also links to third-party homebrew websites, with the
 same conditions.
 
-## 5. BitArcade Premium
+## 5. Free use and BitArcade Premium
 
-BitArcade Premium is an optional purchase made through Google Play. It currently unlocks the consoles marked
-Premium in the app (such as SNES and Genesis / Mega Drive), all console themes and unlimited save-state slots per
-game (without Premium you get 3, plus extra slots you can unlock by watching rewarded ads). Premium also removes
-all ads. Game Boy Advance, Game Boy Color, Game Boy and NES stay free.
+Every console in the app is free to play. Without Premium:
+
+- you have 5 save states, shared by all your games, and you can unlock up to 2 more by watching rewarded ads;
+- you can keep 2 DIY themes (handhelds you design yourself);
+- console skins are collected through the daily check-in;
+- fast-forward may ask you to watch a rewarded ad;
+- the app shows ads.
+
+BitArcade Premium is an optional purchase made through Google Play. It gives unlimited save states and DIY themes,
+all console skins, fast-forward without ads, and no ads at all. Existing save states can always be loaded.
 
 - **Plans and price.** Weekly and monthly subscriptions and a one-time lifetime purchase are offered. A yearly
   subscription is no longer sold, but existing yearly subscribers keep Premium. The price, billing period and any
@@ -80,18 +90,19 @@ all ads. Game Boy Advance, Game Boy Color, Game Boy and NES stay free.
 
 The free version of the app shows ads from Google AdMob. BitArcade Premium turns ads off.
 
-- Rewarded ads are optional. If you watch one, the reward (extra save slots or a speed option) is kept on your
-  device and may be lost if you clear the app's data.
+- Rewarded ads are optional. An extra save slot you unlock is kept on your device and may be lost if you clear the
+  app's data. Fast-forward unlocked with an ad lasts until you leave the game.
 - Ads come from third parties. We are not responsible for the content of ads or for the products and
   services they promote.
 - How ads and usage statistics use your information is described in the [Privacy Policy](privacy-policy.html).
 
 ## 7. Trademarks
 
-Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and SNES are trademarks of Nintendo. Sega,
-Genesis and Mega Drive are trademarks of Sega. Other names may be trademarks of their owners. BitArcade is an
-independent app and is **not affiliated with, endorsed by or sponsored by Nintendo, Sega** or any other console
-maker. The console designs in the app are original artwork or are credited to their authors on the Open source
+Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo, SNES and Nintendo DS are trademarks of
+Nintendo. Sega, Genesis, Mega Drive, Master System, Game Gear and SG-1000 are trademarks of Sega. PlayStation is a
+trademark of Sony, Atari is a trademark of Atari and Neo Geo Pocket is a trademark of SNK. Other names may be
+trademarks of their owners. BitArcade is an independent app and is **not affiliated with, endorsed by or sponsored
+by Nintendo, Sega, Sony, Atari, SNK** or any other console maker. The console designs in the app are original artwork or are credited to their authors on the Open source
 licenses page.
 
 ## 8. Open-source software
@@ -103,6 +114,7 @@ licenses page.
   [github.com/libretro/QuickNES_Core](https://github.com/libretro/QuickNES_Core).
 - Other consoles run on libretro emulator cores. Each core is used under its own license, and the Open source
   licenses page in Settings lists every core with its author, license and source link.
+- The sticker and background art is credited on the Open source licenses page.
 - The Pixelify Sans and Oxanium fonts are used under the SIL Open Font License 1.1.
 
 ## 9. Acceptable use
