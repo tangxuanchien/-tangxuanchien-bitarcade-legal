@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy — BitArcade: GBA & SNES Emulator
 
-**Effective date:** 22 December 2026
+**Effective date:** 23 December 2026
 **App:** BitArcade: GBA & SNES Emulator (Android, package `com.txclabs.gba`)
 **Developer:** TXC Labs ("we", "us")
 
@@ -32,9 +32,10 @@ applies to the payment itself.
 Google Mobile Ads SDK. The ads are:
 
 - a banner above the bottom tab bar;
-- native ad cards on Home, on the language screen and on the first-run screens;
-- a full-screen ad that sometimes appears when you leave a game or close the Premium screen (at most
-  about once a minute);
+- native ad cards on Home, in Explore, in the in-game pause menu, on the language screen and on the first-run
+  screens;
+- a full-screen ad that sometimes appears after the launch screen, when you start a game from the theme screen,
+  when you leave a game or when you close the Premium screen;
 - an app open ad that sometimes appears when you open or return to the app;
 - optional rewarded ads that you can choose to watch to unlock extra save slots or fast-forward speed.
 
@@ -92,6 +93,8 @@ To work, the app keeps the following in its private storage on your phone. We ca
 | Games you download from the in-app game list, and each game's cover image saved next to it | So you can play them and Home can show them offline |
 | BIOS files you choose to import (needed by some consoles) | So those consoles can start |
 | Battery saves (`.sav`), save states and the automatic save made when you leave a game | So your progress is kept |
+| DIY themes you make: button positions, sizes and colors, stickers and backgrounds, including copies of the pictures you pick | To show your handhelds |
+| Daily check-in progress and the skins you collected | To give you your rewards |
 | Settings: language, sound volume, auto save, frame skip, FPS display, console colors and the theme you picked for each console | To remember your preferences |
 | Your consent choice, and the extra save slots or speed options you unlocked with rewarded ads | To respect your choice and keep what you earned |
 | Whether Premium is active (a yes/no flag, checked again with Google Play when the app starts) | To unlock Premium features offline |
@@ -99,6 +102,9 @@ To work, the app keeps the following in its private storage on your phone. We ca
 When you add a game or a BIOS file from your device, you choose the file with Android's system file picker. The
 app can read only the files you pick, and only to load them as games or BIOS files. It does not scan or upload
 your other files.
+
+When you use your own picture as a theme background or sticker, you choose it with Android's photo picker. The app
+keeps a resized copy in its private storage. The picture is never uploaded.
 
 ## 3. Internet use
 
